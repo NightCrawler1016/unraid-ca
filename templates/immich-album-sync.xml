@@ -21,6 +21,8 @@
 
     Designed for Unraid users who run a private Immich server (full library) and a public/family-facing Immich server (curated albums only). Configure sync jobs, schedules, and API keys entirely through the browser — no config files or environment variables needed after the initial setup.
 
+    First login: admin / admin, and you choose a new password right away.
+
     Features:
     - Web UI with password protection
     - Multiple sync jobs with independent schedules
